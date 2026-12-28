@@ -22,3 +22,4 @@ Direkt auf GitHub, ohne Skript:
 
 - [Focaccia](focaccia.md)
 - [Pizza nach neapolitanischer Art](pizza.md)
+- [Pizza mit 24-Stunden-Teig](pizza-24h.md)
