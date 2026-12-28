@@ -1,5 +1,7 @@
 # Pizza nach neapolitanischer Art
 
+Als Alternative gibt es auch [Pizza mit 24-Stunden-Teig](pizza-24h.md).
+
 ## Zutaten für 4 Pizzen
 
 * 350 g Mehl (00, zum Beispiel Caputo von Farina)
